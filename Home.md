@@ -30,7 +30,8 @@ Welcome to the aA-project-Meetup-clone wiki!
         events: {normalizedEventData},
         optionalOrderedList: []
         }
-}```
+}
+```
 
 ## Features List
 * Groups
