@@ -9,16 +9,15 @@ Welcome to the aA-project-Meetup-clone wiki!
     events: {
         eventId: {
             eventData,
-            groupId: "groupType string", //this is categoryId in the db schema image
-            user: {user who is hosting event},
+            groupId: "groupType string",
             venue: {
                 venueData
             }
         optionalOrderedList: []
         },
-    rsvps: {
-        rsvpId: {
-            rsvpData,
+    attendees: {
+        attendeeId: {
+            attendeeData,
             user: {userData},
             event: {eventData}
         },
@@ -30,6 +29,14 @@ Welcome to the aA-project-Meetup-clone wiki!
         events: {normalizedEventData},
         optionalOrderedList: []
         }
+    members: {
+        memberId: {
+            memberData,
+            user: {userData},
+            group: {groupData}
+        },
+        optionalOrderedList: []
+        },
 }
 ```
 
