@@ -4,7 +4,7 @@ Welcome to the aA-project-Meetup-clone wiki!
 ![178128757-09d66881-906b-4a07-8db5-c96b3603c5dc](https://user-images.githubusercontent.com/75222415/180506267-a589b8d2-8d37-4a64-b484-b9f92fad9542.png)
 
 ## Pseudocode of Redux State Shape
-``store = {
+```store = {
     session: {},
     events: {
         eventId: {
@@ -30,7 +30,7 @@ Welcome to the aA-project-Meetup-clone wiki!
         events: {normalizedEventData},
         optionalOrderedList: []
         }
-}``
+}```
 
 ## Features List
 * Groups
