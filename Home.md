@@ -6,23 +6,6 @@ Welcome to the aA-project-Meetup-clone wiki!
 ## Pseudocode of Redux State Shape
 ```store = {
     session: {},
-    events: {
-        eventId: {
-            eventData,
-            groupId: "groupType string",
-            venue: {
-                venueData
-            }
-        optionalOrderedList: []
-        },
-    attendees: {
-        attendeeId: {
-            attendeeData,
-            user: {userData},
-            event: {eventData}
-        },
-        optionalOrderedList: []
-        },
     groups: {
         normalizedGroupData,
         users: {normalizedUserData},
