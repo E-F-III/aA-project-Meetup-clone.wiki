@@ -1,4 +1,4 @@
-`store = {
+```store = {
     session: {
         user: {
             id,
@@ -160,4 +160,4 @@
         venueId
     }
 }
-`
+```
